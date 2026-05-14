@@ -1,0 +1,12 @@
+# Environment — NEVER commit this
+.env
+
+# Dependencies
+node_modules/
+
+# Generated reports (optional — remove this line if you want reports tracked)
+reports/
+
+# System files
+.DS_Store
+Thumbs.db
